@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rlhf-eval-kit"
+version = "0.1.0"
+description = "Validate and summarise RLHF / human-feedback evaluation records for LLM responses"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Muneeb Ul Haq" }]
+keywords = ["rlhf", "llm-evaluation", "human-feedback", "annotation", "cohens-kappa"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+rlhf-eval-kit = "rlhf_eval_kit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
